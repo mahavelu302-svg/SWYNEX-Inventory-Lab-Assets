@@ -1,0 +1,4 @@
+test_id,test_case,expected_result,observed_result,status
+T01,Normal input,24 records load; required fields populated; event IDs unique; assets identifiable.,"24 records; 0 blank cells; 24 unique event IDs; 3 assets identified (LAB-01, LAB-02, LAB-03).",PASS
+T02,Missing or empty input,A record with a blank asset is detected and flagged.,Controlled copy: asset blanked in EVENT-0001; validator detected 1 missing asset value.,PASS
+T03,Constraint violation,"Severity outside the observed project validation set (low, medium, high) is flagged.",Controlled copy: severity changed to 'critical' in EVENT-0001; validator flagged 1 out-of-set value.,PASS
