@@ -1,0 +1,7 @@
+field_name,description,example,notes
+event_id,Synthetic event identifier,EVENT-0001,Preserve as text; expected to be unique.
+asset,Lab asset identifier,LAB-02,Fictional practice asset identifier.
+service,Service associated with the event,Installation,Fictional practice service value.
+severity,Severity assigned to the event,low,"Observed values: low, medium, high."
+event_type,Type of recorded event,access_denied,Fictional practice event category.
+decision,Recorded decision or outcome,allow,"Observed values: allow, deny, review."
