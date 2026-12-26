@@ -1,0 +1,4 @@
+﻿Asset ID,Event Count,Services Observed,Severities Observed,Event Types Observed,Decisions Observed,Owner
+LAB-01,8,Consultation; Installation,high; low; medium,access_denied; configuration_change; login,allow; deny; review,Not provided in source data
+LAB-02,10,Consultation; Installation; Repair,high; low,access_denied; configuration_change; login,allow; deny; review,Not provided in source data
+LAB-03,6,Installation; Repair,high; low; medium,access_denied; configuration_change; login,allow; deny; review,Not provided in source data
